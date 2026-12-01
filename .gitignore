@@ -8,3 +8,12 @@
 __pycache__/
 artifacts/
 recordings/
+
+# Go 构建产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out

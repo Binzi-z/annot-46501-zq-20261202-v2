@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "scope": "小例子3：失效回执的持有令自始无效（两个独立来源）",
+  "epoch": "2026-01-01",
+  "horizon": "2026-02-15",
+  "containers": [
+    { "id": "C0", "retentionDays": 2 }
+  ],
+  "archives": [
+    { "id": "A1", "container": "C0", "storedOn": "2026-01-01" }
+  ],
+  "holds": [
+    {
+      "id": "H1-REG",
+      "archive": "A1",
+      "source": "regulator",
+      "issuedOn": "2026-01-02",
+      "releasedOn": "2026-01-05",
+      "receipt": { "id": "R1", "valid": true, "recordedOn": "2026-01-02" }
+    },
+    {
+      "id": "H2-COURT",
+      "archive": "A1",
+      "source": "court",
+      "issuedOn": "2026-01-03",
+      "releasedOn": "2026-01-08",
+      "receipt": { "id": "R2", "valid": false, "recordedOn": "2026-01-03", "reason": "回执校验失败：签名不匹配" }
+    }
+  ],
+  "appeals": [],
+  "move": [],
+  "query": { "archive": "A1", "proposedDate": "2026-01-06" }
+}

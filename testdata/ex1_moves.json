@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "scope": "小例子1：独立枚举合法物理迁移解释（含冻结容器迁入剪枝）",
+  "epoch": "2026-01-01",
+  "horizon": "2026-02-15",
+  "containers": [
+    { "id": "C0", "retentionDays": 3 },
+    { "id": "C1", "retentionDays": 3 }
+  ],
+  "archives": [
+    { "id": "A1", "container": "C0", "storedOn": "2026-01-01" }
+  ],
+  "holds": [
+    {
+      "id": "H1",
+      "archive": "A1",
+      "source": "regulator",
+      "issuedOn": "2026-01-02",
+      "releasedOn": "2026-01-03",
+      "receipt": { "id": "R1", "valid": true, "recordedOn": "2026-01-02" }
+    }
+  ],
+  "appeals": [
+    { "id": "AP1", "container": "C1", "from": "2026-01-04", "to": "2026-01-04" }
+  ],
+  "move": [
+    {
+      "id": "M1",
+      "archive": "A1",
+      "from": "2026-01-03",
+      "to": "2026-01-05",
+      "source": "C0",
+      "target": "C1"
+    }
+  ],
+  "query": { "archive": "A1", "proposedDate": "2026-01-04" }
+}

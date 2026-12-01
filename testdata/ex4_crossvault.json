@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "scope": "小例子4：冻结中移交带出的跨仓约束（个人冻结跟随档案）",
+  "epoch": "2026-01-01",
+  "horizon": "2026-02-15",
+  "containers": [
+    { "id": "C0", "retentionDays": 2 },
+    { "id": "C1", "retentionDays": 2 }
+  ],
+  "archives": [
+    { "id": "A1", "container": "C0", "storedOn": "2026-01-01" }
+  ],
+  "holds": [],
+  "appeals": [
+    { "id": "AP1", "container": "C0", "from": "2026-01-03", "to": "2026-01-04" }
+  ],
+  "move": [
+    {
+      "id": "M1",
+      "archive": "A1",
+      "from": "2026-01-03",
+      "to": "2026-01-03",
+      "source": "C0",
+      "target": "C1"
+    }
+  ],
+  "query": { "archive": "A1", "proposedDate": "2026-01-04" }
+}
